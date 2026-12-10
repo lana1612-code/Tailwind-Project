@@ -12,3 +12,6 @@
 @utility  nav-link{
     @apply hover:text-primary transition-all duration-300 ease-in-out hover:scale-110 inline-block;
 }
+@utility container{
+    @apply mx-auto px-4;
+}
